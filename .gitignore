@@ -1,0 +1,9 @@
+# 编译产物
+*.exe
+*.o
+*.out
+*.obj
+
+# 系统杂项
+Thumbs.db
+Desktop.ini
