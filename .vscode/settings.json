@@ -1,0 +1,10 @@
+{
+    // Code Runner：C++ 用 GCC 14.2 绝对路径，避开 PATH 里的 32 位 GCC 8.1
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && D:\\MinGW\\mingw64\\bin\\g++.exe -Wall -std=c++17 $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt"
+    },
+    // 在终端里运行（默认的"输出"面板无法输入，cin/scin 会卡死）
+    "code-runner.runInTerminal": true,
+    // 保存时自动格式化（可选，培养代码规范）
+    "editor.formatOnSave": false
+}
