@@ -1,12 +1,10 @@
-#include<bits/stdc++.h>
+#include <iostream>
 using namespace std;
-int main(){
+int main()
+{
     int n;
     cin >> n;
-    while(n>0){
-        int a;
-        cin >> a;
-        cout << a;
-        return 0;
-    }
+    cout << "n";
+    std::
+    return 0;
 }

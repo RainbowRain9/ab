@@ -14,7 +14,7 @@ bool cmp(sd a,sd b){
     }else{
         return 0;
     }
-} ;
+};
 int main(){
     int n;
     cin>>n;
