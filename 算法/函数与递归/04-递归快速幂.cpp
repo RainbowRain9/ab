@@ -14,6 +14,7 @@ long long fun(int x,int y){
     if(y%2==1&&y>0){
         return fun(x,y/2)*fun(x,y/2)*x;
     }
+    return 0;
 }
 int main(){
     int t,x,y;

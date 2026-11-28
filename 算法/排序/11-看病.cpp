@@ -16,6 +16,7 @@ bool cmp(br a,br b){
             return 0;
         }
     }
+    return 0;
 };
 int main(){
     int n,y=0;

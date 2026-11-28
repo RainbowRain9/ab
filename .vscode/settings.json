@@ -1,0 +1,21 @@
+{
+    "markdownlint.config": {
+        "default": false
+    },
+    "cSpell.enableFiletypes": [
+        "!markdown",
+        "!cpp",
+        "!c"
+    ],
+    "errorLens.excludeBySource": [
+        "markdownlint",
+        "cSpell"
+    ],
+    "errorLens.enabledDiagnosticLevels": [
+        "error",
+        "warning"
+    ],
+    "clangd.arguments": [
+        "--header-insertion=never"
+    ]
+}
