@@ -19,7 +19,7 @@ long long fun(int x,int y){
 int main(){
     int t,x,y;
     cin>>t;
-    for(int i=0;i<t;i++){
+    for(int i=0; i<t; i++){
         cin>>x>>y;
         cout<<fun(x,y);
     }
